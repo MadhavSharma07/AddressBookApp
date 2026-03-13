@@ -43,7 +43,7 @@ public class AddressBookController {
 		return new ResponseEntity<>(contactDTO, HttpStatus.OK);
 	}
 	
-	@DeleteMapping("/deletecontact/{firstName}/{lastName}")
+	@DeleteMapping("/deletecontact/{firstName}/{lastName}") // delete contact
 	public ResponseEntity<String> deleteContact(@PathVariable String firstName, @PathVariable String lastName){
 		boolean deleteCheck= addressBookService.deleteContact(firstName, lastName);
 		if(deleteCheck) {

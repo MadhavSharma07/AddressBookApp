@@ -45,7 +45,8 @@ public class AddressBookService {
 		return null;
 	}
 	
-	public boolean deleteContact(String firstName, String LastName) {
+	public boolean deleteContact(String firstName, String LastName) { // method to delete contact
+		
 		boolean removedCheck= contacts.removeIf(c-> c.getFirstName().equalsIgnoreCase(firstName) && c.getLastName().equalsIgnoreCase(LastName));
 		return removedCheck;
 	}
