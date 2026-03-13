@@ -22,7 +22,7 @@ public class AddressBookController {
 	@Autowired
 	AddressBookService addressBookService;
 	
-	@PostMapping("/addcontact")
+	@PostMapping("/addcontact")  // add contact 
 	public ResponseEntity<Contact> addContact(@RequestBody ContactDTO contactDTO) {
 		Contact newContact= addressBookService.addContact(contactDTO);
 		return new ResponseEntity<>(newContact, HttpStatus.CREATED);
