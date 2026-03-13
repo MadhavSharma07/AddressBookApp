@@ -13,7 +13,7 @@ public class AddressBookService {
 	
 	List<Contact> contacts= new ArrayList<>();
 	 
-	public Contact addContact(ContactDTO contactDTO) {
+	public Contact addContact(ContactDTO contactDTO) {  // method to add contact
 		Contact newContact= toEntity(contactDTO);
 		newContact.setId(contacts.size()+1);
 		contacts.add(newContact);
