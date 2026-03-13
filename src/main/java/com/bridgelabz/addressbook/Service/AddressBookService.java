@@ -28,7 +28,7 @@ public class AddressBookService {
 		return contactDTOs;
 	}
 	
-	public Contact editContact(String firstName, String lastName, ContactDTO contactDTO) {
+	public Contact editContact(String firstName, String lastName, ContactDTO contactDTO) {  // edit contact method
 		for (Contact contact:contacts) {
 			if (contact.getFirstName().equalsIgnoreCase(firstName) && contact.getLastName().equalsIgnoreCase(lastName)) {
 				contact.setFirstName(contactDTO.getFirstName());

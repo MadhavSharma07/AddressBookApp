@@ -34,7 +34,7 @@ public class AddressBookController {
 		return new ResponseEntity<>(contacts, HttpStatus.OK);
 	}
 	
-	@PostMapping("/updatecontact/{firstName}/{lastName}")
+	@PostMapping("/updatecontact/{firstName}/{lastName}") // edit
 	public ResponseEntity<ContactDTO> editContact(@PathVariable String firstName, @PathVariable String lastName, @RequestBody ContactDTO contactDTO){
 		Contact updateCon= addressBookService.editContact(firstName, lastName, contactDTO);
 		if (updateCon == null) {
